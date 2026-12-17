@@ -1,6 +1,6 @@
 # Eduardo Luiz da Silva
 
-**Software Engineering Student · QA & Test Automation · Backend Development**
+**Estudante de Engenharia de Software · QA e automação de testes · Desenvolvimento backend**
 
 Olá! Sou estudante de Engenharia de Software e atuo com qualidade de software, testes de aplicações web e APIs, documentação técnica e suporte a sistemas.
 
@@ -26,16 +26,12 @@ Estou aprofundando minha formação em desenvolvimento backend, com foco em Java
 
 ## Projetos selecionados
 
-| Projeto | Descrição | Stack |
+| Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| [API de produtos e usuários](https://github.com/DuduLuiizz/PROJETO-P1) | Projeto acadêmico com CRUD, autenticação, migrations e relacionamentos. | Node.js, Express, TypeScript, TypeORM, MySQL |
+| [API de produtos e usuários](https://github.com/DuduLuiizz/PROJETO-P1) | Projeto acadêmico com CRUD, autenticação, migrações e relacionamentos. | Node.js, Express, TypeScript, TypeORM, MySQL |
 | [Gestão de cinema](https://github.com/DuduLuiizz/cinemapoo) | Projeto acadêmico de backend com módulos de cinema, filmes, sessões e pedidos. | NestJS, TypeScript, Prisma |
 | [Git, GitHub e VS Code](https://github.com/DuduLuiizz/curso-git-github-vscode) | Repositório de apoio ao meu projeto educacional de extensão. | Git, HTML, CSS, JavaScript |
 
 ## Minha abordagem
 
 Aprender os fundamentos, aplicar em projetos práticos, testar o comportamento e documentar as decisões técnicas. Este portfólio é um registro contínuo da minha evolução.
-
----
-
-**English summary:** Software Engineering undergraduate based in Brazil, with experience in software quality and API testing. Currently building backend development skills through practical projects in TypeScript, Node.js and PostgreSQL.
